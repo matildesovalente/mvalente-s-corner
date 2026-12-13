@@ -21,8 +21,9 @@ const Index = () => {
             <a
               key={label}
               href={href}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(href.startsWith("mailto:")
+                ? {}
+                : { target: "_blank", rel: "noopener noreferrer" })}
               className="hover:text-foreground underline-offset-4 hover:underline"
             >
               {label}
