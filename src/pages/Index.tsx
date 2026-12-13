@@ -11,6 +11,23 @@ const Index = () => {
             <span className="text-muted-foreground"> — how it works, and what is still open</span>
           </li>
         </ul>
+        <p className="font-sans text-sm text-muted-foreground space-x-4">
+          {[
+            ["LinkedIn", "https://www.linkedin.com/in/matilde-valente-b1931b36a/"],
+            ["Instagram", "https://www.instagram.com/matildesovalente/"],
+            ["X", "https://x.com/carcalhe"],
+          ].map(([label, href]) => (
+            <a
+              key={label}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground underline-offset-4 hover:underline"
+            >
+              {label}
+            </a>
+          ))}
+        </p>
       </div>
       <footer className="mt-auto pt-12 text-sm text-muted-foreground/50 font-sans">
         mvalente.pt
