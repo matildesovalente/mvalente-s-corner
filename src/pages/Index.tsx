@@ -16,6 +16,7 @@ const Index = () => {
             ["LinkedIn", "https://www.linkedin.com/in/matilde-valente-b1931b36a/"],
             ["Instagram", "https://www.instagram.com/matildesovalente/"],
             ["X", "https://x.com/carcalhe"],
+            ["Email", "mailto:valentematildeda@gmail.com"],
           ].map(([label, href]) => (
             <a
               key={label}
